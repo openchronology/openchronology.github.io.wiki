@@ -11,15 +11,14 @@ timeline.
 
 The following content should be observable, left-to-right:
 
-- A _breadcrumb_ of timelines; with the
-  root being the primary name of the top-level timeline.
+- A _breadcrumb of timespaces_; with the
+  root being the primary name of the top-level timespace.
+  Each breadcrumb is a button, which opens the _timespace dialog_.
 - If in _edit mode_, there should be a "New Timeline" button,
   which creates a new document, and erases the old one.
 - An _import_ button, which opens the _import dialog_.
 - An _export_ button, which opens the _export dialog_.
 - A _settings_ button, which opens the _settings dialog_.
-- A _github link_ button, which opens a new window to the github project.
-- A _download_ button, which downloads the app locally. **FIXME**
 
 
 ## Bottom Bar
@@ -45,6 +44,9 @@ From left-to-right, the following should be observable:
 
 
 # Dialogs
+
+
+
 
 
 # Zoom
