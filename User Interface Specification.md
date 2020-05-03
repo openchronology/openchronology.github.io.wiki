@@ -33,6 +33,20 @@ The following content should be observable, left-to-right:
 - A _timescale_ button, which opens the _timescale dialog_.
 
 
+## Subject
+
+This is the main content of the page - the area which holds the timespace.
+From left-to-right, the following should be observable:
+
+- If in _edit mode_, the _content editing drawer_ will be visible.
+- The _current timespace_ will be in focus, in accordance with the
+  current zoom level and offset.
+- If in _edit mode_, the _content tree drawer_ will be visible.
+
+
+# Dialogs
+
+
 # Zoom
 
 Zoom level is defined as a ratio, or percentage, where `100%` denotes that the
