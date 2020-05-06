@@ -7,6 +7,9 @@ design decisions made for this application.
 [![Build Status](https://travis-ci.org/openchronology/openchronology.github.io.svg?branch=master)](https://travis-ci.org/openchronology/openchronology.github.io)
 [![CI](https://github.com/openchronology/openchronology.github.io/workflows/CI/badge.svg)](https://github.com/openchronology/openchronology.github.io/actions)
 
+[**Module Documentation**](https://htmlpreview.github.io/?https://github.com/openchronology/openchronology.github.io/blob/master/generated-docs/Main.html)
+
+
 This app is built with some very niche engineering tools and specific opinions; you may find some of them
 unusual, but the tool suite has thus far been robust.
 
