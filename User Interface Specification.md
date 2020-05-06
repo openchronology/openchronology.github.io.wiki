@@ -11,8 +11,7 @@ timeline.
 
 The following content should be observable, left-to-right:
 
-- A _current timespace_ button, which, if in edit mode,
-  opens the _timespace dialog_, but if not, it 
+- A _current timespace_ button, which
   opens the _timespace explorer dialog_.
 - If in _edit mode_, there should be a "New Timeline" button,
   which creates a new document, and erases the old one.

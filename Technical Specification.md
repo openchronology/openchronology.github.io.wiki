@@ -49,3 +49,10 @@ $ ./build # ./build production for a minified release
 
 This is the dependency graph for the modules defined in the
 Open Chronology application, where `Main` is the entry point.
+
+# Signals and Queues
+
+![Signals and Queues](https://raw.githubusercontent.com/openchronology/openchronology.github.io/master/signals-and-queues.svg)
+
+This is a dependency graph for the different terms that read from
+and write to various queues and signals in the app.
