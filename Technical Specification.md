@@ -12,13 +12,14 @@ unusual, but the tool suite has thus far been robust.
 ## Prerequisites
 
 - a linux machine (sorry!)
+- [nvm](https://github.com/nvm-sh/nvm) node version v12.16.2
 - [PureScript](https://purescript.org) v0.13.2
 - [Spago](https://github.com/purescript/spago) v0.15.2
-- [nvm](https://github.com/nvm-sh/nvm) node version v12.16.2
-- [ltext](http://ltext.github.io/) v0.1.3 (may require [stack](https://haskellstack.org))
+- [stack](https://haskellstack.org)
 - [browserify](http://browserify.org/) v16.5.0
 - [babelify](https://www.npmjs.com/package/babelify) v10.0.0
 - the `zip` command
+- [graphviz](https://www.graphviz.org/)
 
 ## Description
 
@@ -34,14 +35,59 @@ There's a number of hoops being jumped through in this process:
 
 ## Procedure
 
-After ensuring you have all of the prerequisites installed, the following commands should build the release:
+First, get the code:
+
+```bash
+$ git clone https://github.com/openchronology/openchronology.github.io
+$ cd openchronology.github.io/
+$ git submodule update --init --recursive
+```
+
+Next, you'll have to build `ltext` and `graphmod`:
+
+```bash
+$ cd ltext/
+$ stack build
+$ cd ../graphmod/
+$ stack build
+$ cd ../
+```
+
+Next, install your global NPM dependencies:
+
+```bash
+$ npm install -g purescript spago mocha chromedriver
+```
+
+After that, the following commands should build the release:
 
 ```bash
 $ npm install
-$ spago install
 $ ./build # ./build production for a minified release
 ```
 
+## Testing
+
+The tests are pretty much automatic:
+
+```bash
+$ npm test
+```
+
+> Note: Although `chromium-browser` _should_ work as a driver for
+> chromedriver, on some machines only `google-chrome-stable` works.
+
+## Documentation
+
+There is also integrated documentation:
+
+```bash
+./build_all_docs.sh
+```
+
+This will re-compile the dependency graphs with graphviz. There is
+also documentation available at the wiki, under the repo
+`https://github.com/openchronology/openchronology.github.io.wiki`.
 
 # Modules
 
@@ -56,3 +102,9 @@ Open Chronology application, where `Main` is the entry point.
 
 This is a dependency graph for the different terms that read from
 and write to various queues and signals in the app.
+
+- Green is `READ`
+- Red is `WRITE`
+- Blue is `READ/WRITE`
+- Black is "used by"
+- Yellow is "used by" (for logic functions)
