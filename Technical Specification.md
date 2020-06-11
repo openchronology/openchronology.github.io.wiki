@@ -17,9 +17,9 @@ unusual, but the tool suite has thus far been robust.
 ## Prerequisites
 
 - a linux machine (sorry!)
-- [nvm](https://github.com/nvm-sh/nvm) node version v12.16.2
-- [PureScript](https://purescript.org) v0.13.2
-- [Spago](https://github.com/purescript/spago) v0.15.2
+- [nvm](https://github.com/nvm-sh/nvm) node version v12.x
+- [PureScript](https://purescript.org) v0.13.x
+- [Spago](https://github.com/purescript/spago) v0.15.x
 - [stack](https://haskellstack.org)
 - [browserify](http://browserify.org/) v16.5.0
 - [babelify](https://www.npmjs.com/package/babelify) v10.0.0
