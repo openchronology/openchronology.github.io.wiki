@@ -96,7 +96,7 @@ also documentation available at the wiki, under the repo
 
 # Modules
 
-[![Module Imports](https://raw.githubusercontent.com/openchronology/openchronology.github.io/master/modules.svg)](https://raw.githubusercontent.com/openchronology/openchronology.github.io/master/modules.svg)
+[![Module Imports](https://raw.githubusercontent.com/openchronology/openchronology.github.io/master/modules.png)](https://raw.githubusercontent.com/openchronology/openchronology.github.io/master/modules.png)
 
 This is the dependency graph for the modules defined in the
 Open Chronology application, where `Main` is the entry point.
