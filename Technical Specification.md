@@ -96,14 +96,14 @@ also documentation available at the wiki, under the repo
 
 # Modules
 
-[![Module Imports](https://raw.githubusercontent.com/openchronology/openchronology.github.io/master/modules.png)](https://raw.githubusercontent.com/openchronology/openchronology.github.io/master/modules.png)
+[![Module Imports](https://raw.githubusercontent.com/openchronology/openchronology.github.io/master/graphs/modules.png)](https://raw.githubusercontent.com/openchronology/openchronology.github.io/master/graphs/modules.png)
 
 This is the dependency graph for the modules defined in the
 Open Chronology application, where `Main` is the entry point.
 
 # Signals and Queues
 
-[![Signals and Queues](https://raw.githubusercontent.com/openchronology/openchronology.github.io/master/signals-and-queues.svg)](https://raw.githubusercontent.com/openchronology/openchronology.github.io/master/signals-and-queues.svg)
+[![Signals and Queues](https://raw.githubusercontent.com/openchronology/openchronology.github.io/master/graphs/signals-and-queues.svg)](https://raw.githubusercontent.com/openchronology/openchronology.github.io/master/graphs/signals-and-queues.svg)
 
 This is a dependency graph for the different terms that read from
 and write to various queues and signals in the app.
