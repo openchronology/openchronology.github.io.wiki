@@ -68,7 +68,7 @@ After that, the following commands should build the release:
 
 ```bash
 $ npm install
-$ ./build # ./build production for a minified release
+$ ./scripts/build.sh # ./scripts/build.sh production for a minified release
 ```
 
 ## Testing
@@ -87,21 +87,33 @@ $ npm test
 There is also integrated documentation:
 
 ```bash
-./build_all_docs.sh
+./scripts/build_all_docs.sh
 ```
 
 This will re-compile the dependency graphs with graphviz. There is
 also documentation available at the wiki, under the repo
-`https://github.com/openchronology/openchronology.github.io.wiki`.
+[https://github.com/openchronology/openchronology.github.io.wiki](https://github.com/openchronology/openchronology.github.io.wiki).
+
+There is also html-generated inline documentation at
+[https://github.com/openchronology/openchronology.github.io/blob/master/generated-docs/Main.html](https://htmlpreview.github.io/?https://github.com/openchronology/openchronology.github.io/blob/master/generated-docs/Main.html).
+
+## Contributing
+
+Before every commit, `./scripts/lint.sh` will run, and if successful, it will allow you to commit.
+However, if it's not, that just means the formatter detected differences between "your code" and
+"properly formatted code". To write those changes, run `./scripts/lint.sh write`. However, make
+sure it still compiles with `spago test` - sometimes, it may move a comment thinking it's doing
+the right thing, when it actually comments-out essential code!
 
 # Modules and Packages
 
 [![Module Imports](https://raw.githubusercontent.com/openchronology/openchronology.github.io/master/graphs/modules_verbose.png)](https://raw.githubusercontent.com/openchronology/openchronology.github.io/master/graphs/modules_verbose.png)
 
-This is the dependency graph for the modules defined in the
-Open Chronology application, where `Main` is the entry point.
+This is the dependency graph for _all_ the modules defined in the
+Open Chronology application, where `Main` is the entry point. Below
+lists some perspectives that may be easier to digest.
 
-## Timeline-Time
+## [Timeline-Time](https://github.com/openchronology/purescript-timeline-time)
 
 [![Module Imports](https://raw.githubusercontent.com/openchronology/purescript-timeline-time/master/graphs/modules.png)](https://raw.githubusercontent.com/openchronology/purescript-timeline-time/master/graphs/modules.png)
 
@@ -129,7 +141,9 @@ The module structure is as follows:
 - `Timeline.Time.MaybeLimit` - either a Min, Max, Bounds, or no limits at all.
 - `Timeline.Time.Class` - pretty printing and conversion facilities for time-related data types.
 
-## Timeline
+More details can be found in the [docs](https://htmlpreview.github.io/?https://github.com/openchronology/openchronology.github.io/blob/master/generated-docs/Timeline.Time.Unit.html).
+
+## [Timeline](https://github.com/openchronology/purescript-timeline)
 
 [![Module Imports](https://raw.githubusercontent.com/openchronology/purescript-timeline/master/graphs/modules.png)](https://raw.githubusercontent.com/openchronology/purescript-timeline/master/graphs/modules.png)
 
@@ -151,7 +165,9 @@ The module structure is as follows:
 - `Timeline.UI.*` - the user interface relevant data types
 - `Timeline.Convert.*` - conversion between the two
 
-## OpenChronology.github.io
+More details can be found in the [docs](https://htmlpreview.github.io/?https://github.com/openchronology/openchronology.github.io/blob/master/generated-docs/Timeline.Data.html).
+
+## [OpenChronology.github.io](https://github.com/openchronology/openchronology.github.io)
 
 [![Module Imports](https://raw.githubusercontent.com/openchronology/openchronology.github.io/master/graphs/modules.png)](https://raw.githubusercontent.com/openchronology/openchronology.github.io/master/graphs/modules.png)
 
@@ -169,6 +185,8 @@ The module structure is as follows:
 - `Components.*` - The definition of all React components used in the application
 - `Plumbing.*` - The logical functionality of each UI component
 - `Main` - The main entry point
+
+More details can be found in the [docs](https://htmlpreview.github.io/?https://github.com/openchronology/openchronology.github.io/blob/master/generated-docs/Main.html).
 
 # Signals and Queues
 
