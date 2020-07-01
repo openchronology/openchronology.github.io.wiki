@@ -94,12 +94,81 @@ This will re-compile the dependency graphs with graphviz. There is
 also documentation available at the wiki, under the repo
 `https://github.com/openchronology/openchronology.github.io.wiki`.
 
-# Modules
+# Modules and Packages
 
-[![Module Imports](https://raw.githubusercontent.com/openchronology/openchronology.github.io/master/graphs/modules.png)](https://raw.githubusercontent.com/openchronology/openchronology.github.io/master/graphs/modules.png)
+[![Module Imports](https://raw.githubusercontent.com/openchronology/openchronology.github.io/master/graphs/modules_verbose.png)](https://raw.githubusercontent.com/openchronology/openchronology.github.io/master/graphs/modules_verbose.png)
 
 This is the dependency graph for the modules defined in the
 Open Chronology application, where `Main` is the entry point.
+
+## Timeline-Time
+
+[![Module Imports](https://raw.githubusercontent.com/openchronology/purescript-timeline-time/master/graphs/modules.png)](https://raw.githubusercontent.com/openchronology/purescript-timeline-time/master/graphs/modules.png)
+
+This package defines the data types relevant to instances, or spans, of
+time. It describes these primary goals:
+
+- structures relevant to time-sensitive information, polymorphic
+  in their actual decided value
+- decided analogues of those structures, with all the units implemented
+  as a variant
+- the units available as an enumeration
+- conversions between decided analogues to simulate type conversion
+
+### Modules
+
+The module structure is as follows:
+
+- `Timeline.Time.Unit` - defines the units available as an enumeration
+- `Timeline.Time.Value` - a single instance of time
+- `Timeline.Time.Span` - a "start" and "stop" tuple of time instances
+- `Timeline.Time.Bounds` - a "begin" and "end" tuple of time instances, isomorphic to Span
+- `Timeline.Time.Min` - only "begin", isomorphic to Value
+- `Timeline.Time.Max` - only "end", isomorphic to Value
+- `Timeline.Time.Limit` - either a Min, Max, or Bounds
+- `Timeline.Time.MaybeLimit` - either a Min, Max, Bounds, or no limits at all.
+- `Timeline.Time.Class` - pretty printing and conversion facilities for time-related data types.
+
+## Timeline
+
+[![Module Imports](https://raw.githubusercontent.com/openchronology/purescript-timeline/master/graphs/modules.png)](https://raw.githubusercontent.com/openchronology/purescript-timeline/master/graphs/modules.png)
+
+This package defines data types relevant to the actual mechanism that is
+the user interface being developed. It describes these primary goals:
+
+- a data type relevant for representing a "document" - something that is
+  storable and serializable, but does not save information relevant to only
+  a reader of the data - it only represents data that is shared.
+- data types relevant for the presentation and editing of a document - something
+  that has multiple dynamic properties.
+- conversion between the two.
+
+### Modules
+
+The module structure is as follows:
+
+- `Timeline.Data.*` - the recursive definition for a document
+- `Timeline.UI.*` - the user interface relevant data types
+- `Timeline.Convert.*` - conversion between the two
+
+## OpenChronology.github.io
+
+[![Module Imports](https://raw.githubusercontent.com/openchronology/openchronology.github.io/master/graphs/modules.png)](https://raw.githubusercontent.com/openchronology/openchronology.github.io/master/graphs/modules.png)
+
+This is the primary package that defines the user interface itself. It
+describes these primary goals:
+
+- Create a dynamic, effective user interface
+- Isolate complex logical functionality from the user interface definition
+- Represent user interface state and functionality as Signals and Queues, respectively
+
+### Modules
+
+The module structure is as follows:
+
+- `Components.*` - The definition of all React components used in the application
+- `Plumbing.*` - The logical functionality of each UI component
+- `Main` - The main entry point
 
 # Signals and Queues
 
